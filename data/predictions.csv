@@ -70,9 +70,9 @@ id,created_at,symbol,claim,direction,target_price,horizon_date,confidence,status
 69,2026-08-11 11:08:13,IYT,2026-08-11 midday avoidance: IYT should remain below 90.10 through 2026-08-14 unless DAL and UAL confirm; transportation stays watch-only.,down,90.1,2026-08-14,57,hit,2026-08-16
 70,2026-08-11 11:08:13,KRE,2026-08-11 midday avoidance: no KRE add before close above 78.10 with bank breadth; price should remain below 78.10 without confirmation through 2026-08-14.,down,78.1,2026-08-14,59,hit,2026-08-16
 71,2026-10-01 08:23:51,EFA,EFA R1 126-day momentum is positive (+6.5%); the 61-share systematic re-entry reaches .07 before 2027-02-11.,up,113.07,2027-02-11,55,open,
-72,2026-08-11 13:53:25,IWM,R1 200dma trend stream is ON (+12.8%). Prediction: IWM reaches $369.52 before 2027-02-11; confidence 55%.,up,369.52,2027-02-11,55,open,
+72,2026-08-11 13:53:25,IWM,R1 200dma trend stream is ON (+12.8%). Prediction: IWM reaches $369.52 before 2027-02-11; confidence 55%.,up,369.52,2027-02-11,55,miss,2026-12-11 13:52:00
 73,2026-08-11 13:53:25,EEM,R1 126-day momentum stream is ON (+8.5%). Prediction: EEM reaches $74.25 before 2027-02-11; confidence 55%.,up,74.25,2027-02-11,55,open,
-74,2026-08-11 13:53:25,XLK,R1 200dma trend stream is ON (+18.8%). Prediction: XLK reaches $244.66 before 2027-02-11; confidence 55%.,up,244.66,2027-02-11,55,open,
+74,2026-08-11 13:53:25,XLK,R1 200dma trend stream is ON (+18.8%). Prediction: XLK reaches $244.66 before 2027-02-11; confidence 55%.,up,244.66,2027-02-11,55,miss,2026-12-11 13:52:00
 75,2026-08-12 07:37:21,SMH,R1 200-day trend stream is ON (+28.0%). Prediction: SMH reaches .91 before 2027-02-12; confidence 55%.,up,844.91,2027-02-12,55,open,
 76,2026-08-17 08:31:08,BIL,BIL reaches 92.05 by 2026-11-17 while serving as R1-directed yield ballast.,up,92.05,2026-11-17,55,open,
 77,2026-08-19 13:52:43,GLD,R1 GLD trend entry reaches the broker target $415.52 before the 200-day trend exit is triggered.,up,415.52,2026-08-29,59,miss,2026-08-20 07:35:00
@@ -81,7 +81,7 @@ id,created_at,symbol,claim,direction,target_price,horizon_date,confidence,status
 80,2026-08-20 11:04:56,GLD,"Validated R1 GLD trend, entered at .79875 while above its .18 200dma, reaches .98 before a close below the trend-rule exit.",up,414.98,2026-09-04,55,hit,2026-08-20 13:09:06
 81,2026-08-20 13:53:32,GLD,Validated R1 GLD trend re-entry at $415.52 while above its $413.19 200dma reaches $420.06 before the trend-rule exit.,up,420.06,2026-09-04,55,hit,2026-08-21 13:32:28
 82,2026-08-21 07:41:35,GLD,Validated R1 GLD trend re-entry at 420.76 while above its 413.44 200dma reaches 432.31 before the trend-rule exit.,up,432.31,2026-09-04,55,miss,2026-08-28 10:08:18
-83,2026-08-21 07:41:35,BTC-USD,Validated R1 BTC trend re-entry at 77078.70 while above its 68966.72 200dma reaches 92948.87 before the trend-rule exit.,up,92948.87,2026-11-21,55,open,
+83,2026-08-21 07:41:35,BTC-USD,Validated R1 BTC trend re-entry at 77078.70 while above its 68966.72 200dma reaches 92948.87 before the trend-rule exit.,up,92948.87,2026-11-21,55,miss,2026-12-10 18:35:00
 84,2026-08-29 18:02:05,ETH-USD,WATCH only: ETH reaches 2703.00 within 30 days while no approved live-capital rule exists.,up,2703.0,2026-09-28,55,hit,2026-09-27
 85,2026-08-29 18:02:05,SOL-USD,WATCH only: SOL reaches 116.27 within 30 days while no approved live-capital rule exists.,up,116.27,2026-09-28,55,hit,2026-09-27
 86,2026-08-29 18:02:05,LINK-USD,WATCH only: LINK reaches 12.56 within 30 days while no approved live-capital rule exists.,up,12.56,2026-09-28,55,hit,2026-09-06
